@@ -1,0 +1,22 @@
+.editor-container{
+  display:flex;
+  height:100vh;
+}
+
+#blocks{
+  width:260px;
+  background:#2f2f2f;
+  color:white;
+  overflow-y:auto;
+  padding:10px;
+}
+
+#gjs{
+  flex:1;
+}
+
+.gjs-block{
+  width:auto;
+  height:auto;
+  min-height:auto;
+}
